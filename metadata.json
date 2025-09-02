@@ -1,0 +1,7 @@
+{
+  "name": "McDonald's Customer Service Practice",
+  "description": "An interactive web app for French learners of English to practice handling an unhappy customer at McDonald's. The app uses AI to generate customer dialogue and provide real-time feedback on the learner's responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
